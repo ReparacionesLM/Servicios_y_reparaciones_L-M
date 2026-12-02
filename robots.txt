@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reparacioneslm.github.io/Servicios_y_reparaciones_L-M/sitemap.xml
